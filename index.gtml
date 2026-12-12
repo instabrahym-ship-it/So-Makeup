@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سياسة الخصوصية — So Makeup</title>
+<meta name="description" content="Privacy Policy for So Makeup — سياسة الخصوصية للعبة So Makeup">
+<style>
+:root{--bg:#fdf2f8;--card:#fff;--tx:#3b1030;--mut:#7a5a74;--pk:#db2777;--ln:#f5d0e6}
+@media(prefers-color-scheme:dark){:root{--bg:#1d0f19;--card:#2a1624;--tx:#fbe8f3;--mut:#c9a3bb;--pk:#f472b6;--ln:#4a2a40}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85;font-size:16px}
+.w{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+header{text-align:center;padding:26px 0 10px}
+header h1{margin:0;font-size:28px;color:var(--pk)}
+header p{margin:6px 0 0;color:var(--mut);font-size:14px}
+.tabs{display:flex;gap:8px;justify-content:center;margin:14px 0}
+.tabs a{padding:8px 18px;border-radius:99px;background:var(--card);border:1px solid var(--ln);color:var(--pk);text-decoration:none;font-weight:700;font-size:14px}
+section{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:18px 20px;margin:14px 0}
+h2{margin:0 0 8px;font-size:21px;color:var(--pk)}
+h3{margin:18px 0 4px;font-size:16.5px}
+p,li{margin:6px 0}
+ul{padding-inline-start:22px;margin:6px 0}
+a{color:var(--pk)}
+.en{direction:ltr;text-align:left}
+.note{background:rgba(219,39,119,.08);border-radius:12px;padding:10px 14px;font-size:14.5px}
+footer{text-align:center;color:var(--mut);font-size:13px;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+  <h1>So Makeup</h1>
+  <p>سياسة الخصوصية • Privacy Policy</p>
+  <p>آخر تحديث / Last updated: 12 December 2026</p>
+</header>
+<div class="tabs"><a href="#ar">العربية</a><a href="#en">English</a></div>
+
+<!-- ============================ ARABIC ============================ -->
+<section id="ar">
+<h2>سياسة الخصوصية (العربية)</h2>
+<p>تنطبق هذه السياسة على لعبة الموبايل <b>So Makeup</b> («اللعبة»، «نحن»). نحترم خصوصيتك، وخصوصاً خصوصية الأطفال، ونوضّح هنا ما الذي نجمعه وما الذي لا نجمعه.</p>
+
+<h3>1) ملخص سريع</h3>
+<ul>
+<li>اللعبة <b>لا تتطلب حساباً</b> ولا تطلب اسماً أو بريداً إلكترونياً أو رقم هاتف.</li>
+<li><b>لا نجمع</b> مواقعك الجغرافية ولا صورك ولا جهات اتصالك ولا ملفاتك ولا أي معلومات شخصية.</li>
+<li>لا نبيع بياناتك ولا نشاركها مع أحد.</li>
+<li>اللعبة تعرض <b>إعلانات</b> عبر Google AdMob، وهي مضبوطة لتناسب الأطفال (انظر القسم 4).</li>
+</ul>
+
+<h3>2) المعلومات المحفوظة على جهازك</h3>
+<p>يُحفظ تقدّمك (المراحل، النجوم، العملات، الترقيات، إعدادات الصوت) <b>على جهازك فقط</b> ولا يُرسل إلى خوادمنا. يمكنك حذفه في أي وقت من <i>الإعدادات ← إعادة ضبط اللعبة</i>، أو بحذف بيانات التطبيق أو إلغاء تثبيته.</p>
+
+<h3>3) المعلومات التي نجمعها</h3>
+<p>نحن لا نجمع أي بيانات شخصية بأنفسنا، ولا نستخدم أدوات تحليلات أو تتبّع خاصة بنا. اللعبة لا تحتوي مشتريات حقيقية ولا محادثات ولا تواصلاً مع مستخدمين آخرين.</p>
+
+<h3>4) الإعلانات (Google AdMob)</h3>
+<p>تعرض اللعبة ثلاثة أنواع من الإعلانات: شريط إعلان صغير في شاشتي الخريطة والمتجر، وإعلانات بينية قصيرة بين بعض المراحل، وإعلانات مكافأة اختيارية (مثل مضاعفة الأجرة أو إعادة مرحلة بعد الخسارة).</p>
+<p>تُقدَّم الإعلانات عبر <b>Google AdMob</b>. قد تقوم Google تلقائياً بجمع بعض البيانات التقنية اللازمة لعرض الإعلان وقياس أدائه ومنع الاحتيال، مثل: عنوان الشبكة (IP)، ومعرّفات الجهاز أو معرّف الإعلانات، ونوع الجهاز ونظام التشغيل، وبيانات التفاعل مع الإعلان. تتم معالجة هذه البيانات وفق <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a> و<a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">معلومات AdMob حول البيانات</a>.</p>
+<p>بما أن اللعبة موجّهة أيضاً للأطفال، فإننا نضبط طلبات الإعلانات على <b>«معاملة موجّهة للأطفال» (Child-Directed Treatment)</b> وعلى <b>«دون سن الموافقة»</b>، ونحدّد أعلى تصنيف محتوى للإعلانات بـ <b>«عام» (G)</b>. وهذا يعني أن الإعلانات <b>غير مخصّصة</b> (لا يتم تتبّع الأطفال لأغراض الإعلانات المبنية على الاهتمامات)، وأن المحتوى الإعلاني يكون مناسباً للجميع.</p>
+<p>قد يفتح الإعلان صفحة خارجية (مثل متجر تطبيقات) عند الضغط عليه، وهي خارج سيطرتنا. ننصح الأطفال بالضغط على الإعلانات بوجود أحد الوالدين.</p>
+
+<h3>5) خصوصية الأطفال</h3>
+<p>اللعبة مناسبة لجميع الأعمار. <b>لا نجمع عن عمد</b> معلومات شخصية من الأطفال دون 13 عاماً (أو الحد الأدنى للسن بحسب بلدك)، ولا نطلب من الأطفال أي بيانات. إذا كنت ولي أمر واكتشفت أن طفلك قدّم لنا معلومات شخصية، يرجى مراسلتنا لنحذفها.</p>
+
+<h3>6) الخدمات الخارجية</h3>
+<ul>
+<li><b>Google AdMob</b>: عرض الإعلانات (انظر القسم 4).</li>
+<li><b>Google Fonts</b>: تحمّل اللعبة خط «Cairo» عند الاتصال بالإنترنت، وقد تستلم Google عنوان الشبكة (IP) ومعلومات تقنية بسيطة وفق سياستها.</li>
+</ul>
+
+<h3>7) الاحتفاظ بالبيانات وحذفها</h3>
+<p>لا نحتفظ بأي بيانات شخصية عنك على خوادمنا لأننا لا نجمعها أصلاً. البيانات المحلية يمكنك حذفها بنفسك كما في القسم 2. أما البيانات التي تعالجها Google فتخضع لسياستها.</p>
+
+<h3>8) العملات والمكافآت</h3>
+<p>العملات والنجوم والقسائم داخل اللعبة <b>افتراضية بالكامل</b> ولا قيمة نقدية لها ولا يمكن شراؤها بمال حقيقي.</p>
+
+<h3>9) الأمان</h3>
+<p>بما أن بياناتك تبقى على جهازك، فهي محمية بحماية جهازك. نحرص على استخدام مكتبات وخدمات موثوقة فقط.</p>
+
+<h3>10) التغييرات على هذه السياسة</h3>
+<p>قد نحدّث هذه السياسة عند إضافة ميزات جديدة، وسيظهر تاريخ آخر تحديث في أعلى الصفحة. استمرارك في استخدام اللعبة بعد التحديث يعني موافقتك على النسخة المحدّثة.</p>
+
+<h3>11) التواصل</h3>
+<p>لأي سؤال عن الخصوصية أو لطلب حذف بيانات: <a href="mailto:somakeupapp@gmail.com">somakeupapp@gmail.com</a></p>
+</section>
+
+<!-- ============================ ENGLISH ============================ -->
+<section id="en" class="en">
+<h2>Privacy Policy (English)</h2>
+<p>This policy applies to the mobile game <b>So Makeup</b> (the "Game", "we", "us"). We respect your privacy, especially children's privacy, and explain below what we do and do not collect.</p>
+
+<h3>1) Summary</h3>
+<ul>
+<li>The Game <b>does not require an account</b> and never asks for your name, email address or phone number.</li>
+<li>We <b>do not collect</b> your location, photos, contacts, files or any other personal information.</li>
+<li>We do not sell your data or share it with anyone.</li>
+<li>The Game shows <b>ads</b> through Google AdMob, configured to be suitable for children (see Section 4).</li>
+</ul>
+
+<h3>2) Information stored on your device</h3>
+<p>Your progress (levels, stars, coins, upgrades, sound settings) is stored <b>only on your device</b> and is never sent to our servers. You can delete it at any time via <i>Settings → Reset game</i>, by clearing the app's data, or by uninstalling the Game.</p>
+
+<h3>3) Information we collect</h3>
+<p>We do not collect personal data ourselves, and we do not use our own analytics or tracking tools. The Game has no real-money purchases, no chat and no interaction with other users.</p>
+
+<h3>4) Advertising (Google AdMob)</h3>
+<p>The Game shows three kinds of ads: a small banner on the map and shop screens, short interstitial ads between some levels, and optional rewarded ads (for example doubling a customer's payment or retrying a level after a loss).</p>
+<p>Ads are served by <b>Google AdMob</b>. Google may automatically collect certain technical data needed to deliver ads, measure their performance and prevent fraud, such as IP address, device or advertising identifiers, device type and operating system, and ad interaction data. This data is processed under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob's data disclosures</a>.</p>
+<p>Because the Game is directed at children, we configure ad requests with <b>Tag for Child-Directed Treatment</b> and <b>Tag for Under the Age of Consent</b>, and set the maximum ad content rating to <b>General (G)</b>. This means ads are <b>non-personalized</b> (children are not tracked for interest-based advertising) and ad content is suitable for all audiences.</p>
+<p>An ad may open an external page (such as an app store) when tapped, which is outside our control. We recommend that children tap ads only with a parent present.</p>
+
+<h3>5) Children's privacy</h3>
+<p>The Game is suitable for all ages. We <b>do not knowingly collect</b> personal information from children under 13 (or the applicable minimum age in your country), and we do not ask children for any data. If you are a parent or guardian and believe your child has given us personal information, please contact us and we will delete it.</p>
+
+<h3>6) Third-party services</h3>
+<ul>
+<li><b>Google AdMob</b>: ad delivery (see Section 4).</li>
+<li><b>Google Fonts</b>: the Game loads the "Cairo" font when online; Google may receive your IP address and basic technical information under its own policy.</li>
+</ul>
+
+<h3>7) Data retention and deletion</h3>
+<p>We hold no personal data about you on our servers because we do not collect any. Local data can be deleted by you as described in Section 2. Data processed by Google is subject to Google's policies.</p>
+
+<h3>8) Coins and rewards</h3>
+<p>Coins, stars and vouchers in the Game are <b>entirely virtual</b>, have no cash value and cannot be bought with real money.</p>
+
+<h3>9) Security</h3>
+<p>Your data stays on your device and is protected by your device's own security. We use only trusted libraries and services.</p>
+
+<h3>10) Changes to this policy</h3>
+<p>We may update this policy when we add new features; the "Last updated" date at the top will change. Continuing to use the Game after an update means you accept the updated policy.</p>
+
+<h3>11) Contact</h3>
+<p>For privacy questions or data-deletion requests: <a href="mailto:somakeupapp@gmail.com">somakeupapp@gmail.com</a></p>
+</section>
+
+<footer>© 2026 So Makeup</footer>
+</div>
+</body>
+</html>
